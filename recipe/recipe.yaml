@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.9.131"
+  version: "0.9.132"
 
 package:
   name: graphifyy
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/graphifyy/graphifyy-${{ version }}.tar.gz
-  sha256: 2ca0812e5632870c11bc32c66f4904d5c35b29351cf39ad9d87aca2ccb886db5
+  sha256: 1304573a47b6e46387098bb136cb23436d7a437beb57c09d9862b97e046dd45f
 
 build:
   noarch: python
